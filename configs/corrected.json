@@ -5,7 +5,6 @@
     "password_storage": "hashed",
     "logging": true,
     "unused_ports_enabled": false,
-    "mfa_enabled": true,
     "shared_admin_accounts": false,
     "default_access_policy": "deny"
 }

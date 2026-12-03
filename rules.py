@@ -29,12 +29,6 @@ SECURITY_RULES = {
         "severity": "Medium",
         "recommendation": "Disable unused network ports."
     },
-    "mfa_enabled": {
-        "name": "Multi-Factor Authentication",
-        "expected": True,
-        "severity": "High",
-        "recommendation": "Enable MFA for administrative access."
-    },
     "shared_admin_accounts": {
         "name": "Shared Administrator Accounts",
         "expected": False,

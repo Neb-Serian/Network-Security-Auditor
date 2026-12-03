@@ -16,7 +16,7 @@ corrections for failed security checks.
 ## Features
 
 - Upload network configuration files in JSON format
-- Evaluate eight predefined security policies
+- Evaluate seven predefined security policies
 - Calculate configuration compliance scores
 - Identify passed and failed security checks
 - Display expected and actual configuration values
@@ -31,16 +31,15 @@ corrections for failed security checks.
 
 ## Security Policies
 
-The application evaluates the following eight security policies:
+The application evaluates the following seven security policies:
 
 1. Secure remote access using SSH
 2. SNMPv3
 3. Secure password storage
 4. Security logging
 5. Disabled unused network ports
-6. Multi-factor authentication
-7. Disabled shared administrator accounts
-8. Default-deny access policy
+6. Disabled shared administrator accounts
+7. Default-deny access policy
 
 ## Installation
 
@@ -98,7 +97,7 @@ http://localhost:8501
 | Configuration | Description | Expected Compliance |
 |---|---|---|
 | compliant.json | Normal behavior | 100% |
-| noncompliant.json | Abnormal behavior | 25% |
+| noncompliant.json | Abnormal behavior | 29% |
 | corrected.json | Defensive correction | 100% |
 
 Supporting screenshots, audit reports, and test results 
